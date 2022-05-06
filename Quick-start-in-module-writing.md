@@ -251,5 +251,7 @@ With [cryptosploit.Printer](https://cryptosploit.re86.ru/docs/cryptosploit/cprin
 ```
 Will print red text with blinking `[!]` prefix.
 
+![image](https://i.imgur.com/9GpNf8j.png)
+
 ### Extra information
 Always you can visit our [documentation site](https://cryptosploit.re86.ru/docs/modules/cryptosploit_modules.html) to get more complex information about each class and method.
