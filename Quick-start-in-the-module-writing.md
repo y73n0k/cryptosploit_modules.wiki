@@ -246,8 +246,8 @@ key = self.env.get_var("key").value
 
 #### Printer class
 With [cryptosploit.Printer](https://cryptosploit.re86.ru/docs/cryptosploit/cprint.html#Printer) you can print any data with special prefix and colorize it.
-```python=29
-        return Printer.error("All paramaters must be set")
+```python
+return Printer.error("All paramaters must be set")
 ```
 Will print red text with blinking `[!]` prefix.
 
