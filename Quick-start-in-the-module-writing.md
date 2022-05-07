@@ -110,7 +110,7 @@ Also, you can add any files you need in module directory.
 
 ### Template of the module written only in python
 
-```python=1
+```python
 from cryptosploit.cprint import Printer
 from cryptosploit_modules import BaseModule
 
@@ -156,7 +156,7 @@ module = ExamplePythonModuleName
 
 ### Template of the wrapper in python for other programming languages
 
-```python=1
+```python
 from cryptosploit.cprint import Printer
 from cryptosploit_modules import BaseModule
 
@@ -214,8 +214,8 @@ You can return `check_file` in check_var if you want to check existance of the f
 ##### `command_exec`
 Use this method to execute shell commands.
 
-```python=28
-            return self.command_exec(f"your_binary -k {key} -ct {ciphertext}")
+```python
+return self.command_exec(f"your_binary -k {key} -ct {ciphertext}")
 ```
 
 #### `self.env` - Enviroment class
@@ -224,8 +224,8 @@ With [enviroment class](https://cryptosploit.re86.ru/docs/modules/#Environment) 
 
 ##### `check_var`
 
-```python=7
-        self.env.check_var = self.check_var
+```python
+self.env.check_var = self.check_var
 ```
 
 `check_var` - function that is called before setting a value to module variable, you can write your validation function. It must return `isvalid: bool` and `error_msg: str`.
@@ -240,8 +240,8 @@ crsconsole (templates.examplemodule)> set key 13
 
 ##### Get a variable of your module
 To get value of any variable use method `self.env.get_var("vairable_name_you_need").value`.
-```python=25
-        key = self.env.get_var("key").value
+```python
+key = self.env.get_var("key").value
 ```
 
 #### Printer class
