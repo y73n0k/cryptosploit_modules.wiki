@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/Xw0RG4J.png" width="275"/>
+<img src="https://i.imgur.com/Xw0RG4J.png" width="200"/>
 
 Welcome to the cryptosploit_modules wiki!
 
