@@ -253,5 +253,26 @@ Will print red text with blinking `[!]` prefix.
 
 ![image](https://i.imgur.com/9GpNf8j.png)
 
+You can use: `Printer.positive`, `Printer.negative`, `Printer.info`, `Printer.error`.
+
+
+#### Exceptions
+
+Instead of `Printer.error` you can use [cryptosploit.exceptions](https://cryptosploit.re86.ru/docs/cryptosploit/exceptions.html).
+
+```python
+from cryptosploit.exceptions import ArgError
+
+def run(self):
+    key = self.env.get_var("key").value
+    inp = self.env.get_var("input").value
+    if key and inp:
+        ...
+    else:
+        raise ArgError("All variables must be set!")
+```
+
+Error message will be printed to console.
+
 ### Extra information
 Always you can visit our [documentation site](https://cryptosploit.re86.ru/docs/modules/cryptosploit_modules.html) to get more complex information about each class and method.
