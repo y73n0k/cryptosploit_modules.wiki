@@ -196,7 +196,7 @@ module = ExampleBinaryModuleName
 
 #### BaseModule class
 
-[BaseModule class](https://cryptosploit.re86.ru/docs/modules/cryptosploit_modules.html#BaseModule) has `check_file` and `command_exec` methods. 
+[BaseModule class](https://cryptosploit.re86.ru/docs/modules/#BaseModule) has `check_file` and `command_exec` methods. 
 
 ##### `check_file`
 You can return `check_file` in check_var if you want to check existance of the file.
@@ -220,7 +220,7 @@ Use this method to execute shell commands.
 
 #### `self.env` - Enviroment class
 
-With [enviroment class](https://cryptosploit.re86.ru/docs/modules/cryptosploit_modules.html#Environment) you can override `check_var` function and get variables of your module. 
+With [enviroment class](https://cryptosploit.re86.ru/docs/modules/#Environment) you can override `check_var` function and get variables of your module. 
 
 ##### `check_var`
 
@@ -275,4 +275,4 @@ def run(self):
 Error message will be printed to console.
 
 ### Extra information
-Always you can visit our [documentation site](https://cryptosploit.re86.ru/docs/modules/cryptosploit_modules.html) to get more complex information about each class and method.
+Always you can visit our [documentation site](https://cryptosploit.re86.ru/docs/modules/) to get more complex information about each class and method.
