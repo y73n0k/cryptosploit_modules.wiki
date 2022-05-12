@@ -14,6 +14,8 @@
 ## ❓ What should my module do?
 All the modules are made for **encryption/decryption/attacking** of the different **cryptographic alogrithms** or **encodings**.
 
+You can write any other modules with additional functionality related to cryptography, for example, **file encryption/decryption**.
+
 ## 📁 What is the directory structure of the module?
 
 Also, you can add any files you need.
