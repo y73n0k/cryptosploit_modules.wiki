@@ -74,6 +74,7 @@ crsconsole (templates.examplemodule)> get
 ```
 
 ### do_install.sh
+Optional file, create it if your module need any dependencies/builds.
 Write commands to install any dependencies you need. This script will be executed during the build.
 
 Example:
