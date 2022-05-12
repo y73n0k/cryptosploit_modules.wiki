@@ -261,7 +261,7 @@ You can use: `Printer.positive`, `Printer.negative`, `Printer.info`, `Printer.er
 
 #### Exceptions
 
-Instead of `Printer.error` you can use [cryptosploit.exceptions](https://cryptosploit.re86.ru/docs/cryptosploit/exceptions.html).
+Instead of `Printer.error` you can raise [cryptosploit.exceptions](https://cryptosploit.re86.ru/docs/cryptosploit/exceptions.html).
 
 ```python
 from cryptosploit.exceptions import ArgError
