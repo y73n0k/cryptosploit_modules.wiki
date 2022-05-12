@@ -1,4 +1,4 @@
-# Quick start in module writing
+# Quick start in the module writing
 
 ###### tags: `tutorial` `documentation`
 <br>
