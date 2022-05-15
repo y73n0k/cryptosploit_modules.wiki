@@ -24,6 +24,5 @@ You can choose any of these modules or write another one.
 | Type | Name | Description |
 |------|------|-------------|
 |magic|ciphey|Automatic decryption tool|
-|magic|FeatherDuster|Tool for breaking crypto|
 |symmetric|xortool|Tool for work with xor|
 |symmetric|bacon|Encrypt/decrypt/attack bacon cipher|
