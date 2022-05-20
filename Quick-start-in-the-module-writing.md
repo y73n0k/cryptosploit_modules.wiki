@@ -79,8 +79,8 @@ Write commands to install any dependencies you need. This script will be execute
 
 Example:
 ```
-pip install -r requirements.txt
 git clone https://github.com/Ganapati/RsaCtfTool.git
+pip install -r requirements.txt --target site-packages
 ```
 
 Python modules will be installed in the python **virtual enviroment** and can be accessed by your module.
