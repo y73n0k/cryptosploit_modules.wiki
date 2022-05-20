@@ -83,8 +83,7 @@ git clone https://github.com/Ganapati/RsaCtfTool.git
 pip install -r requirements.txt --target site-packages
 ```
 
-Python modules will be installed in the python **virtual enviroment** and can be accessed by your module.
-Installed **projects/binaries** will be stored **at the modules directory**.
+Python site-packages should be installed in `site-packages` near `__init__.py` or it can be symlink named `site-packages` which points to a shared folder.
 
 ### \_\_init\__.py
 File with your module class. You can write module only in python or use python as a wrapper for your compiled module written in another programming language.
